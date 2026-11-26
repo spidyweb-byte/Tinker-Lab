@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="body.css">
+
+    <title>My Portfolio</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f7fb;
+            color: #222222;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+
+        h1 {
+            text-align: center;
+            color: #1e3a8a;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            color: #0f766e;
+            border-left: 4px solid #0f766e;
+            padding-left: 10px;
+            margin-top: 24px;
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid #e2e8f0;
+            margin: 22px 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 12px;
+        }
+
+        th {
+            background-color: #1e3a8a;
+            color: #ffffff;
+            text-align: left;
+            padding: 10px 12px;
+            border: 1px solid #cbd5e1;
+        }
+
+        td {
+            padding: 10px 12px;
+            border: 1px solid #cbd5e1;
+        }
+
+        tbody tr:nth-child(even) {
+            background-color: #f8fafc;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+         <h1 style="text-transform: uppercase; border-bottom: 2px solid #1e3a8a; padding-bottom: 10px;">
+            MY PORTFOLIO
+        </h1>
+<img src="image.jpeg" alt="Programming, data, and AI study workspace illustration" class="banner-img" style="box-shadow: 0 6px 16px rgba(109, 40, 66, 0.12);">
+        <h2>ABOUT ME</h2>
+        <p style="background-color: #f0fdfa; padding: 12px; border-radius: 6px;">
+            Hello! My name is <b style="color: #0f766e;">Anagha Gadegone</b>.<br>
+            I am a <strong>B.Tech Student at SIT Nagpur</strong>, passionate about
+            <i>programming, algorithms and building software</i>.<br>
+            I enjoy learning new things and improving my technical skills as well as professional skills.
+        </p>
+
+        <hr>
+
+        <h2>MY EDUCATION</h2>
+        <p>
+            <b>Course:</b> Bachelor of Technology (B.Tech)<br>
+            <b>Field:</b> Computer Science / Engineering<br>
+            <b>Year:</b> First Year
+        </p>
+
+        <hr>
+
+        <h2>MY SKILLS</h2>
+        <p>
+            I have skills in <b>HTML</b>, <i>CSS</i>,
+            <u>Python</u> and <strong>Data Structures</strong>.
+        </p>
+
+        <hr>
+
+        <h2>MY INTERESTS</h2>
+        <p>
+            I am interested in <b>Programming</b>,
+            <i>Web Technology</i>,
+            <u>Artificial Intelligence and its functioning</u> and
+            <strong>Emerging Tech</strong>.
+        </p>
+
+        <hr>
+
+        <h2>MY GOALS</h2>
+        <p>
+            My goal is to become a <strong>skilled Artificial Intelligence Engineer</strong>
+            and build useful technology projects and other AI models as successful
+            as ChatGPT, Gemini, etc.<br>
+            I want to continuously <u>learn, practice and improve</u> my skills.
+        </p>
+
+        <hr>
+
+        <h2>CONTACT ME</h2>
+        <p>
+            <b>Email:</b> example@email.com<br>
+            <b>Phone:</b> +91 XXXXX XXXXX<br>
+            <b>Location:</b> India
+        </p>
+
+        <hr>
+
+        <h2>COURSES &amp;PROJECTS</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Course Name</th>
+                    <th>Core Skills Learned</th>
+                    <th>Key Project</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Web Development</td>
+                    <td>HTML5, CSS3, Flexbox</td>
+                    <td>Personal Portfolio Website</td>
+                    <!-- Inline CSS on status cell -->
+                    <td style="color: #15803d; font-weight: bold;">Completed</td>
+                </tr>
+                <tr>
+                    <td>Data Structures</td>
+                    <td>Python, Algorithmic Logic</td>
+                    <td>Arithmetic Solver Application</td>
+                    <!-- Inline CSS on status cell -->
+                    <td style="color: #15803d; font-weight: bold;">Completed</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <hr>
+
+        <!-- Inline CSS on footer/thank you section -->
+        <div style="text-align: center; margin-top: 20px;">
+            <h3 style="color: #1e3a8a; margin-bottom: 6px;"><strong>Thank You!</strong></h3>
+            <p style="margin: 0; color: #475569;">
+            </p>
+        </div>
+    </div>
+
+</body>
+
+</html>

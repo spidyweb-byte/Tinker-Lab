@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <link rel="stylesheet" href="body1.css">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            color: #2d1e2f;
+            margin: 0;
+            padding: 72px 24px 30px 24px;
+            line-height: 1.6;
+            background-color: #f3eff8;
+        }
+
+        .navbar {
+            width: calc(100% - 48px);
+            margin: 0;
+            background-color: #6d2842;
+            padding: 12px 24px;
+            border-radius: 12px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            box-shadow: 0 6px 18px rgba(88, 28, 60, 0.14);
+            position: fixed;
+            top: 14px;
+            left: 24px;
+            z-index: 100;
+            font-family: "Courier New", Courier, monospace;
+        }
+
+        .nav-links {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 6px;
+            flex-wrap: wrap;
+            font-size: 18px;
+        }
+
+        .nav-links a {
+            color: #f3e8ff;
+            text-decoration: none;
+            font-size: 18px;
+            padding: 6px 8px;
+            border-radius: 6px;
+            transition: background-color 0.2s, color 0.2s;
+        }
+
+        .nav-links a:hover {
+            background-color: #f3e8ff;
+            color: #6d2842;
+        }
+
+        .nav-sep {
+            color: #e9d5ff;
+            font-size: 18px;
+            padding: 0 6px;
+            user-select: none;
+        }
+
+        .container {
+            width: 100%;
+            margin: 0 auto;
+            padding: 10px 6px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #6d2842;
+            letter-spacing: 3px;
+            margin-top: 0;
+            margin-bottom: 18px;
+        }
+
+        .banner-img {
+            display: block;
+            width: 100%;
+            max-width: 480px;
+            height: auto;
+            max-height: 220px;
+            object-fit: cover;
+            margin: 0 auto 24px auto;
+            border-radius: 10px;
+            border: 2px solid #d8b4fe;
+        }
+
+        .btn-group {
+            text-align: center;
+            margin-top: 20px;
+            margin-bottom: 18px;
+        }
+
+        .btn-secondary {
+            display: inline-block;
+            background-color: #f3e8ff;
+            color: #5b21b6;
+            border: 1px solid #c4b5fd;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: bold;
+            margin: 4px 6px;
+        }
+
+        .btn-secondary:hover {
+            background-color: #e9d5ff;
+        }
+
+        h2 {
+            color: #5b21b6;
+            background-color: #e9d5ff;
+            border-left: 5px solid #7e2249;
+            padding: 8px 14px;
+            border-radius: 0 6px 6px 0;
+            margin-top: 24px;
+            font-size: 18px;
+            scroll-margin-top: 75px;
+        }
+
+        p {
+            padding-left: 8px;
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid #d8b4fe;
+            margin: 22px 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 12px;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        th {
+            background-color: #6d2842;
+            color: #faf5ff;
+            text-align: left;
+            padding: 12px 14px;
+            border: 1px solid #d8b4fe;
+        }
+
+        td {
+            padding: 11px 14px;
+            border: 1px solid #d8b4fe;
+        }
+
+        tbody tr:nth-child(odd) {
+            background-color: #faf5ff;
+        }
+
+        tbody tr:nth-child(even) {
+            background-color: #f3e8ff;
+        }
+
+        tbody tr:hover {
+            background-color: #ebd6ff;
+        }
+    </style>
+</head>
+
+<body id="top">
+
+    <nav class="navbar">
+        <div class="nav-links">
+            <a href="#about">About</a><span class="nav-sep">|</span>
+            <a href="#education">Education</a><span class="nav-sep">|</span>
+            <a href="#skills">Skills</a><span class="nav-sep">|</span>
+            <a href="#projects">Projects</a><span class="nav-sep">|</span>
+            <a href="#contact">Contact</a><span class="nav-sep">|</span>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1 style="text-transform: uppercase; border-bottom: 2px solid #c4b5fd; padding-bottom: 12px;">
+            MY PORTFOLIO
+        </h1>
+
+        <img src="image.jpeg" alt="Programming, data, and AI study workspace illustration" class="banner-img" style="box-shadow: 0 6px 16px rgba(109, 40, 66, 0.12);">
+
+        <h2 id="about">ABOUT ME</h2>
+        <p style="background-color: #faf5ff; border: 1px solid #ddd6fe; padding: 14px 16px; border-radius: 8px;">
+            Hello! My name is <b style="color: #6d2842;">Anagha Gadegone</b>.<br>
+            I am a <strong style="color: #5b21b6;">B.Tech Student at SIT Nagpur</strong>, passionate about
+            <i>programming, algorithms and building software</i>.<br>
+            I enjoy learning new things and improving my technical skills as well as professional skills.
+        </p>
+
+        <hr>
+
+        <h2 id="education">MY EDUCATION</h2>
+        <p>
+            <b>Course:</b> Bachelor of Technology (B.Tech)<br>
+            <b>Field:</b> Computer Science / Engineering<br>
+            <b>Year:</b> First Year
+        </p>
+
+        <hr>
+
+        <h2 id="skills">MY SKILLS</h2>
+        <p>
+            I have skills in <b>HTML</b>, <i>CSS</i>,
+            <u>Python</u> and <strong>Data Structures</strong>.
+        </p>
+
+        <hr>
+
+        <h2>MY INTERESTS</h2>
+        <p>
+            I am interested in <b>Programming</b>,
+            <i>Web Technology</i>,
+            <u>Artificial Intelligence and its functioning</u> and
+            <strong>Emerging Tech</strong>.
+        </p>
+
+        <hr>
+
+        <h2>MY GOALS</h2>
+        <p style="border-left: 3px solid #c084fc; padding-left: 14px; background-color: #faf5ff; padding-top: 8px; padding-bottom: 8px;">
+            My goal is to become a <strong style="color: #6d2842;">skilled Artificial Intelligence Engineer</strong>
+            and build useful technology projects and other AI models as successful
+            as ChatGPT, Gemini, etc.<br>
+            I want to continuously <u>learn, practice and improve</u> my skills.
+        </p>
+
+        <hr>
+
+        <h2 id="contact">CONTACT ME</h2>
+        <p style="background-color: #faf5ff; border: 1px solid #d8b4fe; padding: 12px 16px; border-radius: 8px;">
+            <b>Email:</b> <a href="mailto:example@email.com" style="color: #6d2842; font-weight: bold;">example@email.com</a><br>
+            <b>Phone:</b> +91 XXXXX XXXXX<br>
+            <b>Location:</b> India
+        </p>
+
+        <hr>
+
+        <h2 id="projects">COURSES &amp; PROJECTS</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Course Name</th>
+                    <th>Core Skills Learned</th>
+                    <th>Key Project</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Web Development</td>
+                    <td>HTML5, CSS3, Flexbox</td>
+                    <td>Personal Portfolio Website</td>
+                    <td style="color: #6d2842; background-color: #f3e8ff; font-weight: bold;">Completed</td>
+                </tr>
+                <tr>
+                    <td>Data Structures</td>
+                    <td>Python, Algorithmic Logic</td>
+                    <td>Arithmetic Solver Application</td>
+                    <td style="color: #6d2842; background-color: #f3e8ff; font-weight: bold;">Completed</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <hr>
+
+        <div class="btn-group">
+            <a href="#contact" class="btn-secondary">Contact Info</a>
+        </div>
+
+        <div style="text-align: center; margin-top: 20px; background-color: #faf5ff; padding: 14px; border-radius: 8px; border: 1px solid #ddd6fe;">
+            <h3 style="color: #6d2842; margin-bottom: 10px;"><strong>Thank You!</strong></h3>
+            <a href="#top" class="btn-secondary" style="padding: 6px 14px; font-size: 13px;">Back to Top ↑</a>
+        </div>
+    </div>
+
+</body>
+
+</html>

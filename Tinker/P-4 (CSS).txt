@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>New York University</title>
+ <link rel="stylesheet" href="body.css">
+<style>
+   .navbar {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            gap: 10px;
+        }
+   .navbar a {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 12px 20px;
+            border: 1px solid black;
+            text-decoration: none
+            background-color: #D8E8F5;
+        }    
+    #institutional_login ul {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 0;
+    }
+    #institutional_login li {
+        border: 2px solid black;
+        padding: 10px;
+        margin: 5px;
+        list-style: none;
+        background-color:#D8E8F5;
+    }  #institutional_cells {
+    text-align: center;
+    width: 100%;
+}
+#institutional_cells ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    gap: 10px;
+}
+#institutional_cells ul li {
+    display: block;
+    width: fit-content;
+    max-width: 100%;
+    box-sizing: border-box;
+    border: 2px solid black;
+    padding: 10px;
+    margin: 0;
+    background-color: #D8E8F5;
+} 
+* {
+    box-sizing: border-box;
+}img {
+    max-width: 100%;
+    height: auto;
+}@media screen and (max-width: 600px) {
+body {
+        width: 100%;
+        margin: 0;
+        padding: 10px;
+        text-align: center;
+        font-size: 14px;
+        overflow-wrap: break-word;
+    }h1 {
+        font-size: 24px;
+    }h2 {
+        font-size: 20px;
+    }
+    p {
+        font-size: 14px;
+        line-height: 1.6;
+    }nav {
+        display: flex;
+        flex-direction: row !important;
+        align-items: center;
+        gap: 10px;
+        width: 100%;
+    }nav a {
+        display: block;
+        max-width: 100%;
+        overflow-wrap: anywhere;
+    } section {
+        width: 100%;
+        max-width: 100%;
+        padding: 10px;
+        margin: 0 auto;
+    }
+    ul {
+        max-width: 100%;
+        padding-left: 20px;
+    }  li {
+        max-width: 100%;
+        overflow-wrap: break-word;
+    }
+    #institutional_login ul {
+        flex-direction: row;
+        align-items: center;
+        width: 100%;
+    }
+    #institutional_login li {
+        max-width: 100%;
+    }
+    #institutional_cells {
+        width: 100%;
+    }
+    #institutional_cells ul {
+        width: 100%;
+        align-items: center;
+    }
+    #institutional_cells ul li {
+        max-width: 100%;
+        white-space: normal;
+    }hr {
+        max-width: 100%;  }
+}
+ @media screen and (min-width: 601px)
+and (max-width: 900px) {    body {
+        padding: 15px;   }
+    section {
+        width: 100%;
+        padding: 15px;
+    }   img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+}
+  @media screen and (min-width: 764px) and (max-width:1000px) {
+    body {
+        background-color: lightblue;
+        color: darkblue;
+    }  
+}
+</style>
+
+
+</head>
+
+<body>
+
+    <h1 align="center">New York University</h1>
+<center><img src="nyu.jpg" alt= "NEW YORK UNIVERSITY" align="center" height ="100" width="200"></center>
+
+    <p align="center">
+        <b>Learning Made Fun</b>
+    </p>
+
+    <hr>
+
+    <nav class="navbar">
+    <center>
+        <a href="#home">Home</a> |
+        <a href="#courses">Courses</a> | 
+        <a href="#faculty">Faculty</a> |
+        <a href="#fees">Fees</a> |
+        <a href="file:///C:/Users/HP/OneDrive/Desktop/Tinker/P-1%20(Portfolio).html">Portfolio</a> |
+        <a href="#about">About Us</a> |
+        <a href="#contact">Contact</a> |
+        <a href="#institutional login">Institutional login</a> 
+    </center>
+    </nav>
+    <hr>
+
+   <section id="home">
+<h2 style="color: #1F3A5F;">Home</h2>
+</section>
+    <h2 id="home">Welcome to New York University</h2>
+
+    <p>
+        New York University is a place where students can learn,
+        develop new skills and prepare themselves for a successful future. <section id="home">
+    </p>
+<hr>
+<section id="courses">
+<h2 style="color: #1F3A5F;">Courses</h2>
+    Our courses include:
+    <ol>
+        <li>Web Development</li>
+        <li>Artificial Intelligence</li>
+        <li>Digital Marketing</li>
+        <li>Business Management</li>
+    </ol>
+<hr>
+
+ <section id="faculty">
+    <h2 style="color: #1F3A5F;">Our Faculty</h2>
+
+    <p><b>Mrs. Shreya Tadas </b> - Web Development</p>
+    <p><b>Mr. Varun Patil </b> - Artificial Intelligence</p>
+    <p><b>Ms. Deepal Kothari </b> - Digital Marketing</p>
+    <p><b>Mr. Aryan Dev </b> - Business Management</p>
+<hr>
+    <section id="fees">
+    <h2 style="color: #1F3A5F;">Fee Structure</h2>
+
+        <table border="1" cellpadding="8">
+
+        <tr>
+            <th>Course</th>
+            <th>Duration</th>
+            <th>Fees</th>
+        </tr>
+
+        <tr>
+            <td>Web Development</td>
+            <td>1 Year</td>
+            <td>$5000</td>
+        </tr>
+
+        <tr>
+            <td>Artificial Intelligence</td>
+            <td>2 Years</td>
+            <td>$9000</td>
+        </tr>
+
+        <tr>
+            <td>Digital Marketing</td>
+            <td>1 Year</td>
+            <td>$4000</td>
+        </tr>
+
+        <tr>
+            <td>Business Management</td>
+            <td>2 Years</td>
+            <td>$7500</td>
+        </tr>
+
+    </table>
+
+  <hr>
+     <section id="about">
+    <h2 style="color: #1F3A5F;">About Us</h2>
+  
+
+    <p>
+        New York University provides students with practical knowledge,
+        experienced teachers and a friendly learning environment.
+        Our aim is to help students achieve their educational and career goals.
+    </p>
+    <p> 
+        Our Placement Records:
+        The Training and Placement Cell works to connect students with leading organizations and provide them with opportunities to build successful careers.<br>
+        Industry Connections – Building strong relationships with reputed companies and organizations.
+
+
+    <section>
+    <hr>
+    <section id="institutional_cells">
+      <h2 style="color: #1F3A5F;">Institutional cells</h2>
+    <ul>
+    <li>Entrepreneurship Cell</li>
+    <li>Arts and Cultural Committee</li>
+    </ul>
+    </section>
+    <hr>
+    <section id= "institutional_login">
+    <h2 style="color: #1F3A5F;">Institutional login</h2>
+    <ul>
+       <li><a href="https://lms.sitnagpur.edu.in" target="blank">Moodle login(LMS)</a></li>
+       <li><a href="https://learn.codetantra.com/login.jsp" target="blank">Code tantra login</a></li>
+       <li><a href="https://elibrary.siu.edu.in/" target="blank">Digital library SIU login</a></li>
+       <li><a href="https://in.turnitin.com/login" target="blank">Turnitin login</a></li>
+    </ul>
+    </section>
+    <hr>
+
+
+    <section id="contact">
+    <h2 style="color: #1F3A5F;">Contact Us</h2>
+
+    <p>
+        Email:
+        <a href="mailto:gadegoneanagha@gmail.com">
+          gadegoneanagha@gmail.com
+        </a>
+    </p>
+
+    <p>
+        Phone:
+        <a href="tel:7249167484">
+            7249167484
+        </a>
+    </p>
+
+    <p>
+        Address: Nagpur, Maharashtra
+    </p>
+
+    <hr>
+
+    <p align="center">
+        <b>© 2026 New York University</b>
+    </p>
+
+    <p align="center">
+        Thank you for visiting our website!
+    </p>
+
+</body>
+
+</html>

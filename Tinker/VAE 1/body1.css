@@ -1,0 +1,6 @@
+/* body1.css */
+body {
+    background-color: #f3eff8;
+    background-image: linear-gradient(135deg, #f5f0fa 0%, #ede4f7 55%, #e5d8f3 100%);
+    min-height: 100vh;
+}
